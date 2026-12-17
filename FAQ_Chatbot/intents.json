@@ -1,0 +1,88 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi",
+        "Hello",
+        "Hey",
+        "Good morning",
+        "How are you",
+        "What's up",
+        "How is it going",
+        "Greetings"
+      ],
+      "responses": [
+        "Hello! How can I help you?",
+        "Hi there! What would you like to know?",
+        "Hey! Welcome to CodeAlpha FAQ Chatbot."
+      ]
+    },
+    {
+      "tag": "about",
+      "patterns": [
+        "What is CodeAlpha",
+        "Tell me about CodeAlpha",
+        "What does CodeAlpha do",
+        "Explain CodeAlpha",
+        "Can you describe CodeAlpha",
+        "Give me information about CodeAlpha",
+        "What is the purpose of CodeAlpha",
+        "Tell me about this organization"
+      ],
+      "responses": [
+        "CodeAlpha is an organization that provides internship and learning opportunities."
+      ]
+    },
+    {
+      "tag": "internship",
+      "patterns": [
+        "What is an internship",
+        "Tell me about internship",
+        "What will I learn during internship",
+        "What is the purpose of internship",
+        "Why should I do an internship",
+        "What skills can I gain from internship",
+        "How does an internship help students",
+        "What do interns do"
+      ],
+      "responses": [
+        "An internship provides practical experience and helps students develop industry-relevant skills."
+      ]
+    },
+    {
+      "tag": "certificate",
+      "patterns": [
+        "Will I get a certificate",
+        "How can I get my certificate",
+        "Do you provide internship certificates",
+        "When will I receive my certificate",
+        "What are the certificate requirements",
+        "How do I become eligible for certificate",
+        "Will CodeAlpha provide a certificate",
+        "Can interns receive certificates"
+      ],
+      "responses": [
+        "Certificate eligibility depends on successfully completing the internship requirements."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye",
+        "Goodbye",
+        "See you later",
+        "Talk to you later",
+        "Have a nice day",
+        "I am leaving",
+        "That's all",
+        "Exit"
+      ],
+      "responses": [
+        "Goodbye! Have a great day!",
+        "See you soon!",
+        "Thanks for chatting. Take care!"
+      ]
+    }
+  ]
+}

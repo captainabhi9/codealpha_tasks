@@ -1,0 +1,20 @@
+﻿# Virtual Environment
+venv/
+.venv/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+
+# Environment Variables
+.env
+
+# Streamlit Secrets
+.streamlit/secrets.toml
+
+# Generated Translation History
+translation_history.json
+
+# IDE Files
+.vscode/
+.idea/
